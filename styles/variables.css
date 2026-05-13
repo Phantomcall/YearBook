@@ -1,0 +1,14 @@
+ :root {
+    --cream:    #f5f0e8;
+    --parchment:#ede6d6;
+    --gold:     #b8922a;
+    --gold-lt:  #e8c96a;
+    --ink:      #1a1714;
+    --ink-mid:  #3d3830;
+    --ink-mute: #7a7060;
+    --rule:     #c8bda8;
+    --maroon:   #6b1e28;
+    --white:    #ffffff;
+    --ff-serif: 'Playfair Display', Georgia, serif;
+    --ff-sans:  'DM Sans', system-ui, sans-serif;
+  }
