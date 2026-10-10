@@ -11,4 +11,7 @@
     --white:    #ffffff;
     --ff-serif: 'Playfair Display', Georgia, serif;
     --ff-sans:  'DM Sans', system-ui, sans-serif;
+    --ff-hand:  'Caveat', 'Segoe Print', cursive;
+    --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    --ease-io:  cubic-bezier(0.77, 0, 0.18, 1);
   }

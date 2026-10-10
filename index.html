@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Northgate High — Class of 2025</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500&family=Caveat:wght@500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles/variables.css">
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+
+<body>
+
+  <!-- COVER -->
+  <section class="cover" id="top">
+    <video class="cover-video" autoplay muted loop playsinline preload="auto" poster="assets/video/cover.jpg"
+      aria-hidden="true">
+      <source src="assets/video/cover.mp4" type="video/mp4" />
+    </video>
+    <div class="cover-shade"></div>
+    <div class="cover-border"><span></span></div>
+    <div class="cover-inner">
+      <p class="cover-school">Northgate High School</p>
+      <div class="cover-rule"></div>
+      <h1 class="cover-title">
+        <span class="cover-word" data-split>The Beacon</span>
+        <em>Class of 2025</em>
+      </h1>
+      <p class="cover-year">Senior Yearbook &mdash; Volume XLVII</p>
+      <a href="#students" class="cover-cta"><span>Open the Book</span></a>
+    </div>
+    <a href="#students" class="scroll-cue" aria-label="Scroll to portraits"><span></span></a>
+  </section>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <a href="#top" class="header-logo">The <span>Beacon</span></a>
+    <nav>
+      <ul class="header-nav">
+        <li><a href="#students">Portraits</a></li>
+        <li><a href="#candids">Candids</a></li>
+        <li><a href="#memories">Memories</a></li>
+        <li><a href="#stats">Class of 2025</a></li>
+      </ul>
+    </nav>
+    <div class="read-progress" id="readProgress"></div>
+  </header>
+
+  <!-- QUOTE -->
+  <div class="quote-banner">
+    <blockquote data-words>"The beautiful thing about learning is that no one can take it away from you."</blockquote>
+    <cite class="reveal" style="--d:.4s">B.B. King &nbsp;&mdash;&nbsp; Selected by the Class of 2025</cite>
+  </div>
+
+  <!-- CAROUSEL SECTION -->
+  <section id="students">
+    <div class="section-inner">
+      <p class="section-label reveal">Senior Portraits</p>
+      <h2 class="section-title reveal" style="--d:.1s">The Faces of <em>2025</em></h2>
+      <div class="section-divider reveal" style="--d:.2s"></div>
+
+      <div class="carousel-outer reveal" style="--d:.3s" aria-roledescription="carousel" aria-label="Senior portraits">
+        <!-- Prev -->
+        <button class="carousel-btn prev" aria-label="Previous student">
+          <svg viewBox="0 0 24 24">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <!-- Track -->
+        <div class="carousel-track-wrap" id="trackWrap">
+          <div class="carousel-track" id="track">
+
+            <!-- ── Slide 1 ── -->
+            <div class="carousel-slide is-active">
+              <div class="slide-photo">
+                <img src="assets/img/amara.jpg" alt="Amara Johnson" draggable="false" style="--pos:50% 30%" />
+              </div>
+              <div class="slide-info" data-index="01">
+                <p class="slide-role">Student Council President</p>
+                <h3 class="slide-name">Amara Johnson</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">We rise by lifting others. This class showed me what that truly means.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Leadership</span>
+                  <span class="slide-tag">Debate</span>
+                  <span class="slide-tag">Track & Field</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 2 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/rafael.jpg" alt="Rafael Ortega" draggable="false" style="--pos:50% 20%" />
+              </div>
+              <div class="slide-info" data-index="02">
+                <p class="slide-role">Valedictorian</p>
+                <h3 class="slide-name">Rafael Ortega</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">The journey is the destination. I walked into Northgate a kid and leave a
+                  thinker.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Science Olympiad</span>
+                  <span class="slide-tag">Chess Club</span>
+                  <span class="slide-tag">3.99 GPA</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 3 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/siona.jpg" alt="Siona Kim" draggable="false" style="--pos:50% 20%" />
+              </div>
+              <div class="slide-info" data-index="03">
+                <p class="slide-role">Drama Club Lead</p>
+                <h3 class="slide-name">Siona Kim</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">All the world's a stage, and I plan to take every single role it offers me.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Theatre</span>
+                  <span class="slide-tag">Choir</span>
+                  <span class="slide-tag">Art Club</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 4 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/daniel.jpg" alt="Daniel Mensah" draggable="false" style="--pos:50% 25%" />
+              </div>
+              <div class="slide-info" data-index="04">
+                <p class="slide-role">Varsity Captain</p>
+                <h3 class="slide-name">Daniel Mensah</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Hard work beats talent when talent doesn't work hard. I lived by that every day.
+                </p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Basketball</span>
+                  <span class="slide-tag">Track</span>
+                  <span class="slide-tag">NHS</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 5 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/lucia.jpg" alt="Lucia Torres" draggable="false" style="--pos:48% 40%" />
+              </div>
+              <div class="slide-info" data-index="05">
+                <p class="slide-role">Editor, The Northgate Ledger</p>
+                <h3 class="slide-name">Lucia Torres</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Words have the power to change the world. I'm just getting started writing mine.
+                </p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Journalism</span>
+                  <span class="slide-tag">Model UN</span>
+                  <span class="slide-tag">Spanish Club</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 6 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/ethan.jpg" alt="Ethan Brooks" draggable="false" style="--pos:45% 30%" />
+              </div>
+              <div class="slide-info" data-index="06">
+                <p class="slide-role">Band Director</p>
+                <h3 class="slide-name">Ethan Brooks</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Music is the shorthand of emotion. Four years of rehearsals — not one wasted
+                  note.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Orchestra</span>
+                  <span class="slide-tag">Jazz Ensemble</span>
+                  <span class="slide-tag">Marching Band</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 7 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/nadia.jpg" alt="Nadia Abdi" draggable="false" style="--pos:50% 30%" />
+              </div>
+              <div class="slide-info" data-index="07">
+                <p class="slide-role">Science Olympiad</p>
+                <h3 class="slide-name">Nadia Abdi</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Somewhere, something incredible waits to be known — I'm going to find it.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Biology</span>
+                  <span class="slide-tag">Robotics</span>
+                  <span class="slide-tag">Math Team</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 8 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/jordan.jpg" alt="Jordan Wu" draggable="false" style="--pos:50% 30%" />
+              </div>
+              <div class="slide-info" data-index="08">
+                <p class="slide-role">Art Honor Society</p>
+                <h3 class="slide-name">Jordan Wu</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Creativity is intelligence having fun. This school gave me room to play.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Fine Arts</span>
+                  <span class="slide-tag">Photography</span>
+                  <span class="slide-tag">Film Society</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 9 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/priya.jpg" alt="Priya Gupta" draggable="false" style="--pos:52% 35%" />
+              </div>
+              <div class="slide-info" data-index="09">
+                <p class="slide-role">Debate Team Captain</p>
+                <h3 class="slide-name">Priya Gupta</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Change begins at the end of your comfort zone. I proved that to myself every
+                  single round.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Debate</span>
+                  <span class="slide-tag">Model UN</span>
+                  <span class="slide-tag">NHS</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 10 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/carlos.jpg" alt="Carlos Morales" draggable="false" style="--pos:55% 30%" />
+              </div>
+              <div class="slide-info" data-index="10">
+                <p class="slide-role">Chess Club President</p>
+                <h3 class="slide-name">Carlos Morales</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Think twice, move once. Chess taught me patience. Life will need a lot more.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Chess</span>
+                  <span class="slide-tag">Coding Club</span>
+                  <span class="slide-tag">Math Team</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 11 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/zara.jpg" alt="Zara Nguyen" draggable="false" style="--pos:55% 40%" />
+              </div>
+              <div class="slide-info" data-index="11">
+                <p class="slide-role">Salutatorian</p>
+                <h3 class="slide-name">Zara Nguyen</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Do not wait; the time will never be just right. Start now. Start here. Start with
+                  this.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Yearbook</span>
+                  <span class="slide-tag">NHS</span>
+                  <span class="slide-tag">Swim Team</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- ── Slide 12 ── -->
+            <div class="carousel-slide">
+              <div class="slide-photo">
+                <img src="assets/img/tobias.jpg" alt="Tobias Park" draggable="false" style="--pos:40% 25%" />
+              </div>
+              <div class="slide-info" data-index="12">
+                <p class="slide-role">Film Society Founder</p>
+                <h3 class="slide-name">Tobias Park</h3>
+                <div class="slide-rule"></div>
+                <p class="slide-quote">Every frame is a choice. Four years of choices brought me here. I'd choose it all
+                  again.</p>
+                <div class="slide-meta">
+                  <span class="slide-tag">Film</span>
+                  <span class="slide-tag">Photography</span>
+                  <span class="slide-tag">Drama</span>
+                </div>
+              </div>
+            </div>
+
+          </div><!-- /track -->
+        </div><!-- /wrap -->
+
+        <!-- Next -->
+        <button class="carousel-btn next" aria-label="Next student">
+          <svg viewBox="0 0 24 24">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+      </div><!-- /outer -->
+
+      <!-- Progress bar (doubles as autoplay timer) -->
+      <div class="carousel-progress">
+        <div class="carousel-progress-fill" id="progressFill"></div>
+        <div class="carousel-timer" id="timer"></div>
+      </div>
+
+      <!-- Counter + thumbnails -->
+      <div class="carousel-counter">
+        <span class="counter-text" id="counterName" aria-live="polite">Amara Johnson</span>
+        <button class="autoplay-toggle" id="autoplayToggle" aria-pressed="true">Pause</button>
+        <span class="counter-num" id="counterNum">01 / 12</span>
+      </div>
+      <div class="carousel-dots" id="dots"></div>
+
+    </div>
+  </section>
+
+  <!-- CANDIDS -->
+  <section class="candids" id="candids">
+    <div class="candids-head">
+      <p class="section-label reveal">Off the Record</p>
+      <h2 class="section-title reveal" style="--d:.1s">Candids &amp; <em>In-Betweens</em></h2>
+    </div>
+    <div class="marquee" style="--speed:60s">
+      <div class="marquee-track">
+        <figure class="polaroid"><img src="assets/img/candid-029.jpg" alt="" loading="lazy" /><figcaption>Field trip selfies</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-065.jpg" alt="" loading="lazy" /><figcaption>Yellow day</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-058.jpg" alt="" loading="lazy" /><figcaption>Garden club</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-074.jpg" alt="" loading="lazy" /><figcaption>Mr. Okafor, legend</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-081.jpg" alt="" loading="lazy" /><figcaption>City trip '24</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-024.jpg" alt="" loading="lazy" /><figcaption>Ceramics finals</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-098.jpg" alt="" loading="lazy" /><figcaption>Results day!!</figcaption></figure>
+      </div>
+    </div>
+    <div class="marquee marquee--reverse" style="--speed:70s">
+      <div class="marquee-track">
+        <figure class="polaroid"><img src="assets/img/candid-051.jpg" alt="" loading="lazy" /><figcaption>Lunch break</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-082.jpg" alt="" loading="lazy" /><figcaption>By the harbour</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-056.jpg" alt="" loading="lazy" /><figcaption>Spirit week</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-028.jpg" alt="" loading="lazy" /><figcaption>Culture day</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-045.jpg" alt="" loading="lazy" /><figcaption>Before first bell</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-070.jpg" alt="" loading="lazy" /><figcaption>Group chat drama</figcaption></figure>
+        <figure class="polaroid"><img src="assets/img/candid-025.jpg" alt="" loading="lazy" /><figcaption>Kiln's ready</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-strip" id="stats">
+    <div class="stats-inner">
+      <div class="reveal"><span class="stat-number" data-count="312">312</span><span class="stat-label">Graduates</span></div>
+      <div class="reveal" style="--d:.08s"><span class="stat-number" data-count="94" data-suffix="%">94%</span><span class="stat-label">College Bound</span></div>
+      <div class="reveal" style="--d:.16s"><span class="stat-number" data-count="47">47</span><span class="stat-label">Clubs &amp; Teams</span></div>
+      <div class="reveal" style="--d:.24s"><span class="stat-number" data-count="2.4" data-prefix="$" data-suffix="M" data-decimals="1">$2.4M</span><span class="stat-label">Scholarships Earned</span></div>
+      <div class="reveal" style="--d:.32s"><span class="stat-number" data-count="4">4</span><span class="stat-label">Years Together</span></div>
+    </div>
+  </div>
+
+  <!-- MEMORIES -->
+  <section class="memory-section" id="memories">
+    <div class="section-inner">
+      <p class="section-label reveal">Class Memories</p>
+      <h2 class="section-title reveal" style="--d:.1s">Things We'll <em>Never Forget</em></h2>
+      <div class="section-divider reveal" style="--d:.2s"></div>
+      <div class="memory-grid">
+        <article class="memory-card memory-card--wide reveal" data-num="01">
+          <div class="memory-media"><img src="assets/img/trip.jpg" alt="Two classmates sitting together on the senior trip" loading="lazy" /></div>
+          <div class="memory-body">
+            <span class="memory-tag">Senior Trip</span>
+            <p class="memory-text">The rain didn't stop us from dancing on the pier at midnight. That's the moment I
+              knew this class was something special.</p>
+            <p class="memory-author">— Amara J.</p>
+          </div>
+        </article>
+        <article class="memory-card reveal" style="--d:.1s" data-num="02">
+          <div class="memory-media">
+            <video muted loop playsinline preload="none" poster="assets/video/prom.jpg" aria-hidden="true">
+              <source src="assets/video/prom.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="memory-body">
+            <span class="memory-tag">Prom Night</span>
+            <p class="memory-text">The DJ played our song three times in a row because we wouldn't stop requesting it.
+              Mrs. Hadley still owes us an apology.</p>
+            <p class="memory-author">— Daniel M.</p>
+          </div>
+        </article>
+        <article class="memory-card reveal" data-num="03">
+          <div class="memory-media">
+            <video muted loop playsinline preload="none" poster="assets/video/homecoming.jpg" aria-hidden="true">
+              <source src="assets/video/homecoming.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="memory-body">
+            <span class="memory-tag">Homecoming</span>
+            <p class="memory-text">We lost the game but won the halftime show. The whole stadium sang along. Coach
+              cried. We all did.</p>
+            <p class="memory-author">— Ethan B.</p>
+          </div>
+        </article>
+        <article class="memory-card reveal" style="--d:.1s" data-num="04">
+          <div class="memory-media"><img src="assets/img/finals.jpg" alt="Two students comparing notes during finals week" loading="lazy" /></div>
+          <div class="memory-body">
+            <span class="memory-tag">Finals Week</span>
+            <p class="memory-text">The library at 2 AM with coffee cups and highlighters — a collective refusal to give
+              up. We were exhausted. We were alive.</p>
+            <p class="memory-author">— Lucia T.</p>
+          </div>
+        </article>
+        <article class="memory-card reveal" style="--d:.2s" data-num="05">
+          <div class="memory-media">
+            <video muted loop playsinline preload="none" poster="assets/video/talent.jpg" aria-hidden="true">
+              <source src="assets/video/talent.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="memory-body">
+            <span class="memory-tag">Talent Show</span>
+            <p class="memory-text">Siona convinced twelve of us to do a flash mob during Priya's speech. The look on
+              Principal Chen's face was priceless.</p>
+            <p class="memory-author">— Siona K.</p>
+          </div>
+        </article>
+        <article class="memory-card memory-card--wide memory-card--full reveal" data-num="06">
+          <div class="memory-media">
+            <video muted loop playsinline preload="none" poster="assets/video/graduation.jpg" aria-hidden="true">
+              <source src="assets/video/graduation.mp4" type="video/mp4" />
+            </video>
+          </div>
+          <div class="memory-body">
+            <span class="memory-tag">Graduation Day</span>
+            <p class="memory-text">We walked across that stage as individuals. We sat back down as a class that changed
+              each other forever.</p>
+            <p class="memory-author">— Rafael O.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="footer-marquee" aria-hidden="true">
+      <div class="footer-marquee-track">
+        <span>Class of 2025 <i>✦</i> The Beacon <i>✦</i> Northgate High <i>✦</i></span>
+        <span>Class of 2025 <i>✦</i> The Beacon <i>✦</i> Northgate High <i>✦</i></span>
+      </div>
+    </div>
+    <span class="footer-logo">The Beacon &rsquo;25</span>
+    <p>Northgate High School &nbsp;&middot;&nbsp; Class of 2025 &nbsp;&middot;&nbsp; All rights reserved</p>
+    <a href="#top" class="back-to-top">Back to the cover ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
